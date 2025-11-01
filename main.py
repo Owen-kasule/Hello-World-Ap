@@ -6,8 +6,9 @@ Run:
 """
 
 def main() -> None:
-    print("Hello, World!")
-    print("This is a simple Python console app to verify your dev setup.")
+    print("Hello, World")
+    print("My name is Owen,")
+    print("This is a simple Python console app to verify my dev setup.")
 
 
 if __name__ == "__main__":

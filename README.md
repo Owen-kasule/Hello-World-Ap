@@ -41,6 +41,11 @@ This is a simple Python console app to verify my dev setup.
 ```
 
 
+## Time Spent
+
+Total: 45 minutes
+
+
 
 ## Useful Websites
 
