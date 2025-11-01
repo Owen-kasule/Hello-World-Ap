@@ -5,9 +5,8 @@ This is a minimal Python console application used to validate a working developm
 The purpose is to practice professional software habits: keeping a tidy repository, writing a concise README, and verifying that the tooling (Python, VS Code, and Git) is configured correctly.
 
 ### Demo Video (1 minute)
-Replace the link below with your video URL showing your face, the app running, and a quick code walkthrough.
 
-[Software Demo Video](https://YOUR_VIDEO_LINK_HERE)
+[Software Demo Video](https://youtu.be/6b1iN7dfixg)
 
 ---
 
@@ -28,7 +27,8 @@ You should see:
 
 ```
 Hello, World!
-This is a simple Python console app to verify your dev setup.
+My name is Owen,
+This is a simple Python console app to verify my dev setup.
 ```
 
 ### Project structure
@@ -40,20 +40,7 @@ This is a simple Python console app to verify your dev setup.
 └── main.py         # Hello World entrypoint
 ```
 
----
 
-## Time Spent
-
-Record your time here (replace with your actual entries):
-
-| Date       | Activity                       | Minutes |
-|------------|--------------------------------|---------|
-| 2025-11-01 | Set up repo and code           | 15      |
-| 2025-11-01 | Write README and polish        | 10      |
-|            |                                |         |
-|            | Total                          | 25      |
-
----
 
 ## Useful Websites
 
